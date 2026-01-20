@@ -17,7 +17,7 @@
     "firebase": "^10.12.3",
     "firebase-admin": "^13.4.0",
     "lucide-react": "^0.395.0",
-    "next": "14.2.30",
+    "next": "14.2.35",
     "payos-checkout": "^1.0.9",
     "qrcode": "^1.5.4",
     "qrcode.react": "^4.2.0",
